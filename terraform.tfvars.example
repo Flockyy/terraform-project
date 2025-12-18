@@ -1,0 +1,6 @@
+# Example variable values
+# Copy this file to terraform.tfvars and customize the values
+
+aws_region   = "us-east-1"
+project_name = "myproject"
+environment  = "dev"
